@@ -14,6 +14,28 @@
 - 👾 a **student** exploring new ideas
 - ⭐ currently working on **robots and unmanned vessels**
 
+<br clear="right">
+
+## Projects
+
+### Marine robotics
+
+| Repository | What it does | Start here |
+| --- | --- | --- |
+| [MarineRoboLab](https://github.com/Agn4869/MarineRoboLab) | Guidance, control and learning algorithms, with reproducible experiments | [Examples](https://github.com/Agn4869/MarineRoboLab/tree/main/examples) |
+| [MarineRoboSim](https://github.com/Agn4869/MarineRoboSim) | Vessel dynamics, offline simulation and FMU integration | [ASV path following](https://github.com/Agn4869/MarineRoboSim/blob/main/docs/asv/path_following.md) |
+| [MarineRoboAssets](https://github.com/Agn4869/MarineRoboAssets) | Robot models, meshes and physical parameters | [3D model gallery](https://agn4869.github.io/MarineRoboAssets/) |
+| [MarineRoboStudio](https://github.com/Agn4869/MarineRoboStudio) | Gazebo and ROS 2 operator workbench for marine scenarios | [Harbor navigation](https://github.com/Agn4869/MarineRoboStudio/tree/main/examples/asv/harbor_navigation) · Private |
+
+### Humanoid robotics and control
+
+| Repository | What it does | Access |
+| --- | --- | --- |
+| [RUA-G1](https://github.com/Agn4869/RUA-G1) | Unitree G1 agent and workbench for task planning, perception and preview | Private |
+| [Gala](https://github.com/Agn4869/Gala) | Whole-body motion, simulation and [Orin deployment](https://github.com/Agn4869/Gala/tree/main/deploy) | Private |
+| [g1-video-supermimic](https://github.com/Agn4869/g1-video-supermimic) | Video-to-motion retargeting and G1 tracking research | Private |
+| [crane-fan-antisway](https://github.com/Agn4869/crane-fan-antisway) | Modeling, simulation and experiments for fan-assisted crane sway control | Private |
+
 <h3><big>/ current skills /</big></h3>
 <hr align="left" width="45%">
 
